@@ -1,3 +1,0 @@
-chmod -w filename.txt --- to remove permissions
-chmod 777 to give all permissions
-chmod +x to give all permissions
